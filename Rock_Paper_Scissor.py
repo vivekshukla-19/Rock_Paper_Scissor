@@ -22,3 +22,7 @@ if(user == "rock" or user == "paper" or user == "scissor"):             # if use
 else:
     print("try again !!")
 
+
+print("Thanks for playing ")
+
+
